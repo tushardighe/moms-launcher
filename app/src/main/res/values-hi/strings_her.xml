@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="her_back">वापस</string>
+    <string name="her_open_youtube">YouTube खोलें</string>
+    <string name="her_more">और देखें</string>
+    <string name="her_previous">पिछले</string>
+    <string name="her_page">%1$d / %2$d</string>
+
+    <string name="her_battery_normal">बैटरी %1$d%%</string>
+    <string name="her_battery_charging">चार्ज हो रहा है: %1$d%%</string>
+    <string name="her_battery_full">बैटरी पूरी भर गई है। चार्जर निकाल सकती हैं।</string>
+    <string name="her_battery_low">बैटरी %1$d%%. कृपया जल्दी चार्ज करें।</string>
+    <string name="her_battery_very_low">बैटरी %1$d%%. कृपया अभी चार्ज करें।</string>
+
+    <string name="her_setup_hint">सेटअप के लिए फूल को 2 सेकंड तक दबाकर रखें।</string>
+
+    <string name="her_admin_flower_description">एडमिन: 2 सेकंड तक दबाकर रखें</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- YouTube screen (PRD 6.2). -->
+    <string name="her_back">Back</string>
+    <string name="her_open_youtube">Open YouTube</string>
+    <string name="her_more">More</string>
+    <string name="her_previous">Previous</string>
+    <!-- Page number between Previous and More: %1$d is this page, %2$d the number of pages. -->
+    <string name="her_page">%1$d / %2$d</string>
+
+    <!-- Battery line under the date. %1$d is the charge in percent. -->
+    <string name="her_battery_normal">Battery %1$d%%</string>
+    <string name="her_battery_charging">Charging: %1$d%%</string>
+    <string name="her_battery_full">Battery full. You can unplug the charger.</string>
+    <string name="her_battery_low">Battery %1$d%%. Please charge soon.</string>
+    <string name="her_battery_very_low">Battery %1$d%%. Please charge now.</string>
+
+    <!-- First-run hint at the bottom of her home screen (PRD 10.5). -->
+    <string name="her_setup_hint">Hold the flower for 2 seconds to set up.</string>
+
+    <!-- Accessibility label of the admin flower in the header (PRD 7.1). -->
+    <string name="her_admin_flower_description">Admin: press and hold for 2 seconds</string>
+</resources>

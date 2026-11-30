@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Launcher, portrait</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&amp;display=swap">
+<style>
+body{margin:0}
+button{font-family:inherit;cursor:pointer;transition:transform .12s}
+button:active{transform:scale(.97)}
+a{color:#8F1D52}a:hover{color:#3D1029}
+</style>
+</helmet>
+<div style="width: 890px; height: 1260px; box-sizing: border-box; padding: 44px 48px 48px; position: relative; overflow: hidden; background: #FFF0F5; font-family: Nunito, system-ui, sans-serif; color: #3D1029; display: flex; flex-direction: column; gap: 30px">
+
+<sc-if value="{{ showFlowers }}" hint-placeholder-val="{{ true }}">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; left: -70px; bottom: -80px; width: 300px; height: 300px"><g fill="#F9BFD3"><circle cx="12" cy="6.5" r="4"></circle><circle cx="17.2" cy="10.3" r="4"></circle><circle cx="15.2" cy="16.4" r="4"></circle><circle cx="8.8" cy="16.4" r="4"></circle><circle cx="6.8" cy="10.3" r="4"></circle></g><circle cx="12" cy="12" r="2.6" fill="#FFD98A"></circle></svg>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; left: 190px; bottom: -60px; width: 150px; height: 150px"><g fill="#FBD3E0"><circle cx="12" cy="6.5" r="4"></circle><circle cx="17.2" cy="10.3" r="4"></circle><circle cx="15.2" cy="16.4" r="4"></circle><circle cx="8.8" cy="16.4" r="4"></circle><circle cx="6.8" cy="10.3" r="4"></circle></g><circle cx="12" cy="12" r="2.6" fill="#FFE3A6"></circle></svg>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; right: -90px; bottom: -100px; width: 340px; height: 340px"><g fill="#F7B3CB"><circle cx="12" cy="6.5" r="4"></circle><circle cx="17.2" cy="10.3" r="4"></circle><circle cx="15.2" cy="16.4" r="4"></circle><circle cx="8.8" cy="16.4" r="4"></circle><circle cx="6.8" cy="10.3" r="4"></circle></g><circle cx="12" cy="12" r="2.6" fill="#FFD98A"></circle></svg>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; left: 430px; top: -70px; width: 170px; height: 170px"><g fill="#FBD3E0"><circle cx="12" cy="6.5" r="4"></circle><circle cx="17.2" cy="10.3" r="4"></circle><circle cx="15.2" cy="16.4" r="4"></circle><circle cx="8.8" cy="16.4" r="4"></circle><circle cx="6.8" cy="10.3" r="4"></circle></g><circle cx="12" cy="12" r="2.6" fill="#FFE3A6"></circle></svg>
+</sc-if>
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; position: relative; height: 124px; flex: none">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="font-size: 46px; font-weight: 900; line-height: 1.1; color: {{accent}}">{{greeting}}</div>
+<div style="font-size: 30px; font-weight: 600; color: #5C2A44">{{date}}</div>
+</div>
+<div style="display: flex; align-items: center; gap: 28px">
+<div style="font-size: 68px; font-weight: 900; line-height: 1; color: {{accent}}">{{time}}</div>
+<button aria-label="Admin: press and hold for 2 seconds" onPointerDown="{{ holdStart }}" onPointerUp="{{ holdEnd }}" onPointerLeave="{{ holdEnd }}" style="width: 112px; height: 112px; border: none; background: none; padding: 0">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width: 112px; height: 112px"><g fill="#EE7FA8"><circle cx="12" cy="6.5" r="4"></circle><circle cx="17.2" cy="10.3" r="4"></circle><circle cx="15.2" cy="16.4" r="4"></circle><circle cx="8.8" cy="16.4" r="4"></circle><circle cx="6.8" cy="10.3" r="4"></circle></g><circle cx="12" cy="12" r="2.6" fill="#FFD166"></circle></svg>
+</button>
+</div>
+</div>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<div style="flex: 1; min-height: 0; position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 30px">
+<button onClick="{{ openYoutube }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #FCD3E1; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" stroke-linejoin="round" style="width: 84px; height: 84px"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.5v5l4.5-2.5z" fill="#3D1029"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">YouTube</span>
+</button>
+<button onClick="{{ openGame }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #FFE0CC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width: 84px; height: 84px"><rect x="4" y="5" width="10" height="14" rx="2"></rect><path d="M14 7.5l4.6 1.2a2 2 0 0 1 1.4 2.4l-2.3 8.6"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">Solitaire</span>
+</button>
+<button onClick="{{ openGame }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #E8DBFA; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" style="width: 84px; height: 84px"><rect x="4" y="4" width="16" height="16" rx="3.5"></rect><g fill="#3D1029" stroke="none"><circle cx="8.5" cy="8.5" r="1.3"></circle><circle cx="15.5" cy="8.5" r="1.3"></circle><circle cx="12" cy="12" r="1.3"></circle><circle cx="8.5" cy="15.5" r="1.3"></circle><circle cx="15.5" cy="15.5" r="1.3"></circle></g></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">Ludo</span>
+</button>
+<button onClick="{{ openGame }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #D6F0E0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" stroke-linecap="round" style="width: 84px; height: 84px"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">Word Search</span>
+</button>
+<button onClick="{{ openGame }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #FFEFC2; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" stroke-linejoin="round" style="width: 84px; height: 84px"><path d="M5 9h3.5a2 2 0 1 1 4 0H19v4.5a2 2 0 1 0 0 4V20H5z"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">Jigsaw</span>
+</button>
+<button onClick="{{ openGame }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 140px; height: 140px; border-radius: 50%; background: #D8EAFB; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#3D1029" stroke-width="1.8" style="width: 84px; height: 84px"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1">Sudoku</span>
+</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isYoutube }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; min-height: 0; position: relative; display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; align-items: center; gap: 28px; flex: none">
+<button onClick="{{ goHome }}" style="display: flex; align-items: center; gap: 14px; height: 104px; padding: 0 44px 0 30px; border: none; border-radius: 52px; background: {{accent}}; color: #FFFFFF; font-size: 44px; font-weight: 900"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width: 52px; height: 52px"><path d="M15 5l-7 7 7 7"></path></svg>Back</button>
+<div style="font-size: 40px; font-weight: 900">Choose what to watch</div>
+</div>
+<div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 26px">
+<sc-for list="{{ channels }}" as="ch" hint-placeholder-count="6">
+<button onClick="{{ openChannel }}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 12px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 36px; box-shadow: 0 8px 0 #F3A9C4; color: #3D1029">
+<span style="width: 96px; height: 96px; border-radius: 50%; background: #FCD3E1; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 52px; height: 52px"><path d="M9 7v10l8.5-5z" fill="#3D1029"></path></svg></span>
+<span style="font-size: {{labelSize}}px; font-weight: 900; line-height: 1.05; text-align: center">{{ch.label}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isApp }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; min-height: 0; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; background: #FFFFFF; border: 4px solid #F3A9C4; border-radius: 40px; padding: 48px; text-align: center">
+<div style="font-size: 54px; font-weight: 900">{{appTitle}}</div>
+<div style="font-size: 32px; font-weight: 600; color: #5C2A44; max-width: 760px; line-height: 1.35">It fills the whole screen. The tablet's Home button always brings her back to the launcher.</div>
+<button onClick="{{ goHome }}" style="height: 104px; padding: 0 56px; border: none; border-radius: 52px; background: {{accent}}; color: #FFFFFF; font-size: 44px; font-weight: 900">Home</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isAdmin }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; min-height: 0; position: relative; display: flex; flex-direction: column; gap: 22px; background: #3D1029; border-radius: 40px; padding: 34px 38px 38px; color: #FFFFFF">
+<div style="display: flex; align-items: center; justify-content: space-between; flex: none">
+<div style="font-size: 44px; font-weight: 900">Admin</div>
+<a href="Admin.dc.html" style="display: flex; align-items: center; height: 80px; padding: 0 32px; border-radius: 40px; border: 2px solid #F6CFDD; color: #FFFFFF; font-size: 28px; font-weight: 900; text-decoration: none; margin-left: auto; margin-right: 16px">Edit tiles</a>
+<button onClick="{{ goHome }}" style="height: 80px; padding: 0 40px; border: none; border-radius: 40px; background: #FFFFFF; color: #3D1029; font-size: 32px; font-weight: 900">Close</button>
+</div>
+<div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 20px">
+<sc-for list="{{ adminItems }}" as="it" hint-placeholder-count="6">
+<button onClick="{{ openAdminApp }}" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 8px; padding: 0 30px; text-align: left; background: #5A1E3F; border: 2px solid #8A4A6B; border-radius: 28px; color: #FFFFFF">
+<span style="font-size: 34px; font-weight: 900; line-height: 1.1">{{it.label}}</span>
+<span style="font-size: 22px; font-weight: 600; color: #F6CFDD; line-height: 1.25">{{it.hint}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#A8245F","options":["#A8245F","#8F1D52","#B5365A","#7A2E8C"]},"labelSize":{"editor":"range","default":44,"min":32,"max":56,"step":2,"unit":"px"},"showFlowers":{"editor":"boolean","default":true},"$preview":{"width":890,"height":1260}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { screen: 'home', appTitle: '', now: new Date() };
+  }
+  componentDidMount() { this.tick = setInterval(() => this.setState({ now: new Date() }), 20000); }
+  componentWillUnmount() { clearInterval(this.tick); clearTimeout(this.hold); }
+  renderVals() {
+    const s = this.state.screen;
+    const d = this.state.now;
+    const h = d.getHours();
+    const go = (screen, appTitle) => () => this.setState({ screen: screen, appTitle: appTitle || '' });
+    return {
+      accent: this.props.accent ?? '#A8245F',
+      labelSize: this.props.labelSize ?? 44,
+      showFlowers: this.props.showFlowers ?? true,
+      greeting: h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening',
+      date: d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }),
+      time: d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }),
+      isHome: s === 'home', isYoutube: s === 'youtube', isApp: s === 'app', isAdmin: s === 'admin',
+      appTitle: this.state.appTitle,
+      goHome: go('home'),
+      openYoutube: go('youtube'),
+      openGame: go('app', 'The game opens here'),
+      openChannel: go('app', 'YouTube opens on this channel'),
+      openAdminApp: go('app', 'The admin app opens here'),
+      holdStart: () => { clearTimeout(this.hold); this.hold = setTimeout(() => this.setState({ screen: 'admin' }), 2000); },
+      holdEnd: () => clearTimeout(this.hold),
+      channels: [
+        { label: 'Bhajans' }, { label: 'Old film songs' }, { label: 'Cooking' },
+        { label: 'News' }, { label: 'TV serials' }, { label: 'Yoga' }
+      ],
+      adminItems: [
+        { label: 'Settings', hint: 'Wi-Fi, sound, brightness' },
+        { label: 'Play Store', hint: 'Install or update apps' },
+        { label: 'All apps', hint: 'Everything on the tablet' },
+        { label: 'Edit home tiles', hint: 'Add, remove, reorder, rename' },
+        { label: 'Edit YouTube channels', hint: 'Paste a channel link' },
+        { label: 'Appearance', hint: 'Colour, text size, flowers' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

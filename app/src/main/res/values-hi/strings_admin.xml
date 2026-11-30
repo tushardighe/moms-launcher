@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- एडमिन ढाँचा -->
+    <string name="admin_title">एडमिन</string>
+    <string name="admin_back_to_her_screen">उनकी स्क्रीन पर वापस</string>
+    <string name="admin_section_home_tiles">होम टाइलें</string>
+    <string name="admin_section_youtube_tiles">YouTube टाइलें</string>
+    <string name="admin_section_appearance">रूप-रंग</string>
+    <string name="admin_section_quick_launch">झटपट खोलें</string>
+
+    <!-- साझा -->
+    <string name="admin_move_up">ऊपर करें</string>
+    <string name="admin_move_down">नीचे करें</string>
+    <string name="admin_add">जोड़ें</string>
+    <string name="admin_remove">हटाएँ</string>
+    <string name="admin_search_apps">ऐप खोजें</string>
+    <string name="admin_no_apps">इस टैबलेट पर कोई ऐप नहीं मिला।</string>
+    <string name="admin_no_apps_match">खोज से कोई ऐप नहीं मिला।</string>
+
+    <!-- होम टाइलें -->
+    <string name="admin_tiles_subtitle">टैबलेट पर इंस्टॉल सभी ऐप में से चुनें। उनकी स्क्रीन पर YouTube के साथ अधिकतम पाँच और ऐप दिखते हैं।</string>
+    <string name="admin_tiles_on_her_screen">उनकी स्क्रीन पर (%2$d में से %1$d)</string>
+    <string name="admin_tiles_always_first">हमेशा पहले</string>
+    <string name="admin_tiles_none_chosen">अभी कोई ऐप नहीं चुना गया है। सभी ऐप की सूची से जोड़ें।</string>
+    <string name="admin_tiles_rename">%1$s का नाम बदलें</string>
+    <string name="admin_tiles_not_installed">इंस्टॉल नहीं है</string>
+    <string name="admin_tiles_remove_from_screen">उनकी स्क्रीन से हटाएँ</string>
+    <string name="admin_tiles_all_apps">इस टैबलेट के सभी ऐप</string>
+    <string name="admin_tiles_full">उनकी स्क्रीन भर गई है। नया ऐप जोड़ने के लिए पहले कोई ऐप हटाएँ।</string>
+
+    <!-- YouTube टाइलें -->
+    <string name="admin_yt_subtitle">हर टाइल एक चैनल, एक प्लेलिस्ट या एक वीडियो खोलती है। YouTube के शेयर बटन से लिंक कॉपी करके यहाँ चिपकाएँ।</string>
+    <string name="admin_yt_video">वीडियो</string>
+    <string name="admin_yt_hint_video">वीडियो का लिंक चिपकाएँ, जैसे youtube.com/watch?v=… या youtu.be/…</string>
+    <string name="admin_yt_ok_video">यह वीडियो तुरंत चलने लगेगा।</string>
+    <string name="admin_yt_error_is_video">यह एक वीडियो का लिंक है। इसे लगाने के लिए वीडियो चुनें।</string>
+    <string name="admin_yt_error_video_form">वीडियो का लिंक लगाएँ: youtube.com/watch?v=… या youtu.be/…. यह उनकी स्क्रीन पर नहीं दिखेगी।</string>
+    <string name="admin_yt_label_cd">टाइल का नाम</string>
+    <string name="admin_yt_label_placeholder">टाइल का नाम</string>
+    <string name="admin_yt_link_cd">YouTube लिंक</string>
+    <string name="admin_yt_channel">चैनल</string>
+    <string name="admin_yt_playlist">प्लेलिस्ट</string>
+    <string name="admin_yt_test">जाँचें</string>
+    <string name="admin_yt_remove_cd">टाइल हटाएँ</string>
+    <string name="admin_yt_add">टाइल जोड़ें</string>
+    <string name="admin_yt_helper">अधिकतम 30 टाइलें। उनकी स्क्रीन पर एक बार में छह दिखती हैं, साथ में “और देखें” और “पिछले” बटन। अगर सिर्फ़ एक हो, तो YouTube बटन उसे सीधे खोल देता है।</string>
+    <string name="admin_yt_none">अभी कोई YouTube टाइल नहीं है। टाइल न होने पर उनका YouTube बटन YouTube ऐप खोलता है।</string>
+    <string name="admin_yt_hint_channel">चैनल का लिंक चिपकाएँ, जैसे youtube.com/@name</string>
+    <string name="admin_yt_hint_playlist">v= और list= वाला वीडियो लिंक तुरंत चलने लगता है; प्लेलिस्ट लिंक सिर्फ़ प्लेलिस्ट का पेज खोलता है।</string>
+    <string name="admin_yt_ok_channel">चैनल का पेज खुलेगा।</string>
+    <string name="admin_yt_ok_playlist_autoplay">वीडियो लिंक: तुरंत चलने लगेगा।</string>
+    <string name="admin_yt_ok_playlist_page">प्लेलिस्ट का पेज खुलेगा, जहाँ उन्हें Play दबाना होगा। तुरंत चलाने के लिए वीडियो लिंक लगाएँ।</string>
+    <string name="admin_yt_error_not_youtube">यह YouTube का लिंक नहीं है। यह टाइल उनकी स्क्रीन पर नहीं दिखेगी।</string>
+    <string name="admin_yt_error_is_playlist">यह प्लेलिस्ट का लिंक है। इसे लगाने के लिए प्लेलिस्ट चुनें।</string>
+    <string name="admin_yt_error_is_channel">यह चैनल का लिंक है। इसे लगाने के लिए चैनल चुनें।</string>
+    <string name="admin_yt_error_channel_form">चैनल का लिंक लगाएँ: youtube.com/@name, /channel/UC… या /c/name. यह उनकी स्क्रीन पर नहीं दिखेगी।</string>
+    <string name="admin_yt_error_playlist_form">प्लेलिस्ट लिंक (playlist?list=…) या v= और list= वाला वीडियो लिंक लगाएँ। यह उनकी स्क्रीन पर नहीं दिखेगी।</string>
+
+    <!-- रूप-रंग -->
+    <string name="admin_look_subtitle">बदलाव उनकी स्क्रीन पर तुरंत दिखते हैं।</string>
+    <string name="admin_look_colour">रंग</string>
+    <string name="admin_look_colour_rose">गुलाबी</string>
+    <string name="admin_look_colour_plum">जामुनी</string>
+    <string name="admin_look_colour_lavender">लैवेंडर</string>
+    <string name="admin_look_text_size">अक्षरों का आकार</string>
+    <string name="admin_look_text_large">बड़ा</string>
+    <string name="admin_look_text_extra_large">बहुत बड़ा</string>
+    <string name="admin_look_flowers">फूल</string>
+    <string name="admin_look_on">चालू</string>
+    <string name="admin_look_off">बंद</string>
+    <string name="admin_look_name">अभिवादन में नाम</string>
+    <string name="admin_look_name_placeholder">नाम नहीं चाहिए तो खाली छोड़ें</string>
+
+    <!-- झटपट खोलें -->
+    <string name="admin_quick_subtitle">उनकी स्क्रीन से छिपी हर चीज़ यहाँ से खोली जा सकती है।</string>
+    <string name="admin_quick_settings">सेटिंग्स</string>
+    <string name="admin_quick_settings_hint">वाई-फ़ाई, आवाज़, रोशनी</string>
+    <string name="admin_quick_play_store">Play Store</string>
+    <string name="admin_quick_play_store_hint">ऐप इंस्टॉल या अपडेट करें</string>
+    <string name="admin_quick_all_apps">सभी ऐप</string>
+    <string name="admin_quick_all_apps_hint">टैबलेट पर कुछ भी खोलें</string>
+    <string name="admin_quick_files">फ़ाइलें</string>
+    <string name="admin_quick_files_hint">फ़ोटो और डाउनलोड</string>
+    <string name="admin_quick_update">सॉफ़्टवेयर अपडेट</string>
+    <string name="admin_quick_update_hint">टैबलेट के अपडेट देखें</string>
+    <string name="admin_quick_home_app">होम ऐप बदलें</string>
+    <string name="admin_quick_home_app_hint">OnePlus की होम स्क्रीन पर वापस जाएँ</string>
+    <string name="admin_all_apps_subtitle">खोलने के लिए किसी ऐप पर टैप करें।</string>
+
+    <!-- रिमोट -->
+    <string name="admin_section_remote">रिमोट</string>
+    <string name="admin_remote_subtitle">Google Sheet बदलकर कहीं से भी उनकी टाइलें बदलें। जब उनकी स्क्रीन खुली होती है, टैबलेट हर कुछ मिनट में शीट पढ़ता है।</string>
+    <string name="admin_remote_link_cd">शीट का लिंक</string>
+    <string name="admin_remote_link_placeholder">शीट का लिंक चिपकाएँ</string>
+    <string name="admin_remote_sync_now">अभी पढ़ें</string>
+    <string name="admin_remote_turn_off">बंद करें</string>
+    <string name="admin_remote_status_off">बंद है। उनकी टाइलें इसी टैबलेट पर तय होती हैं।</string>
+    <string name="admin_remote_status_syncing">शीट पढ़ी जा रही है…</string>
+    <string name="admin_remote_status_never">शीट अभी तक पढ़ी नहीं गई है। “अभी पढ़ें” दबाएँ।</string>
+    <string name="admin_remote_status_ok">उनकी स्क्रीन शीट के अनुसार है। पिछली बार पढ़ी गई: %1$s.</string>
+    <string name="admin_remote_error_bad_link">यह https:// से शुरू होने वाला लिंक नहीं है। उनकी टाइलें नहीं बदली हैं।</string>
+    <string name="admin_remote_error_unreachable">शीट तक पहुँच नहीं हो सकी। वाई-फ़ाई जाँचें। उनकी टाइलें जैसी हैं वैसी रहेंगी, और टैबलेट फिर कोशिश करेगा।</string>
+    <string name="admin_remote_error_not_a_sheet">इस लिंक से शीट नहीं खुलती। Google Sheets में File &gt; Share &gt; Publish to web चुनें और वही लिंक चिपकाएँ। उनकी टाइलें नहीं बदली हैं।</string>
+    <string name="admin_remote_error_empty">शीट में टाइल की कोई पंक्ति नहीं है। उनकी टाइलें नहीं बदली हैं।</string>
+    <string name="admin_remote_error_rows">शीट में गलतियाँ हैं, इसलिए उनकी टाइलें नहीं बदली हैं। ये पंक्तियाँ ठीक करें:</string>
+    <string name="admin_remote_skipped">ये पंक्तियाँ छोड़ दी गईं:</string>
+    <string name="admin_remote_row_unknown_type">पंक्ति %1$d: पहले कॉलम में App, Channel, Playlist या Video होना चाहिए।</string>
+    <string name="admin_remote_row_bad_link">पंक्ति %1$d: तीसरे कॉलम में YouTube चैनल, प्लेलिस्ट या वीडियो का लिंक नहीं है।</string>
+    <string name="admin_remote_row_missing_app">पंक्ति %1$d: किसी ऐप का नाम नहीं लिखा है।</string>
+    <string name="admin_remote_row_app_not_found">पंक्ति %1$d: इस नाम का कोई ऐप टैबलेट पर नहीं है।</string>
+    <string name="admin_remote_row_too_many_apps">पंक्ति %1$d: उनकी स्क्रीन पर सिर्फ़ पाँच ऐप आ सकते हैं।</string>
+    <string name="admin_remote_row_too_many_youtube">पंक्ति %1$d: सिर्फ़ 30 YouTube टाइलें आ सकती हैं।</string>
+    <string name="admin_remote_how_title">इसे कैसे शुरू करें</string>
+    <string name="admin_remote_how_1">1. तीन कॉलम वाली Google Sheet बनाएँ: Type, Label, और Link or app. हर टाइल के लिए एक पंक्ति रखें।</string>
+    <string name="admin_remote_how_2">2. ऐप के लिए पहले कॉलम में App लिखें और तीसरे में ऐप का नाम, जैसा इस टैबलेट पर दिखता है। Label ज़रूरी नहीं है; लिखने पर टाइल का नाम बदल जाता है।</string>
+    <string name="admin_remote_row_bad_picture">पंक्ति %1$d: Picture कॉलम में https:// से शुरू होने वाला लिंक नहीं है। YouTube की तस्वीर इस्तेमाल होगी।</string>
+    <string name="admin_remote_how_3">3. YouTube के लिए Channel, Playlist या Video लिखें, फिर टाइल का नाम, फिर लिंक। नाम खाली छोड़ने पर YouTube का अपना शीर्षक दिखता है। टाइल पर YouTube की तस्वीर दिखती है; अपनी तस्वीर के लिए चौथे कॉलम Picture में तस्वीर का लिंक डालें।</string>
+    <string name="admin_remote_how_4">4. Google Sheets में File &gt; Share &gt; Publish to web चुनें, Publish दबाएँ, और लिंक यहाँ चिपकाएँ।</string>
+    <string name="admin_remote_how_5">5. किसी पंक्ति में गलती हो, तो शीट ठीक होने तक उनकी स्क्रीन पर कुछ नहीं बदलता।</string>
+    <string name="admin_remote_managed">ये टाइलें आपकी शीट से आती हैं। इन्हें शीट में बदलें, या यहाँ बदलने के लिए रिमोट में जाकर शीट बंद करें।</string>
+</resources>

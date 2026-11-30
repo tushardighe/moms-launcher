@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground_her">#FFF0F5</color>
+    <color name="icon_background">#FFF0F5</color>
+
+    <!-- Pink window background so a cold start never flashes white. -->
+    <style name="Base.Theme.MomsLauncher" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ground_her</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.MomsLauncher" parent="Base.Theme.MomsLauncher" />
+</resources>

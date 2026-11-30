@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Admin frame -->
+    <string name="admin_title">Admin</string>
+    <string name="admin_back_to_her_screen">Back to her screen</string>
+    <string name="admin_section_home_tiles">Home tiles</string>
+    <string name="admin_section_youtube_tiles">YouTube tiles</string>
+    <string name="admin_section_appearance">Appearance</string>
+    <string name="admin_section_quick_launch">Quick launch</string>
+
+    <!-- Shared -->
+    <string name="admin_move_up">Move up</string>
+    <string name="admin_move_down">Move down</string>
+    <string name="admin_add">Add</string>
+    <string name="admin_remove">Remove</string>
+    <string name="admin_search_apps">Search apps</string>
+    <string name="admin_no_apps">No apps found on this tablet.</string>
+    <string name="admin_no_apps_match">No apps match your search.</string>
+    <string name="admin_youtube" translatable="false">YouTube</string>
+
+    <!-- Home tiles -->
+    <string name="admin_tiles_subtitle">Pick apps from everything installed on the tablet. Her screen shows YouTube plus up to five more.</string>
+    <string name="admin_tiles_on_her_screen">On her screen (%1$d of %2$d)</string>
+    <string name="admin_tiles_always_first">Always first</string>
+    <string name="admin_tiles_none_chosen">No apps chosen yet. Add them from the list of all apps.</string>
+    <string name="admin_tiles_rename">Rename %1$s</string>
+    <string name="admin_tiles_not_installed">Not installed</string>
+    <string name="admin_tiles_remove_from_screen">Remove from her screen</string>
+    <string name="admin_tiles_all_apps">All apps on this tablet</string>
+    <string name="admin_tiles_full">Her screen is full. Remove an app to add another.</string>
+
+    <!-- YouTube tiles -->
+    <string name="admin_yt_subtitle">Each tile opens one channel, one playlist or one video. Paste the link from YouTube\'s Share button.</string>
+    <string name="admin_yt_video">Video</string>
+    <string name="admin_yt_link_placeholder_video" translatable="false">youtube.com/watch?v=…</string>
+    <string name="admin_yt_hint_video">Paste a video link, such as youtube.com/watch?v=… or youtu.be/…</string>
+    <string name="admin_yt_ok_video">Plays this video straight away.</string>
+    <string name="admin_yt_error_is_video">This is a link to a single video. Choose Video to use it.</string>
+    <string name="admin_yt_error_video_form">Use a video link: youtube.com/watch?v=… or youtu.be/…. Not shown on her screen.</string>
+    <string name="admin_yt_label_cd">Tile label</string>
+    <string name="admin_yt_label_placeholder">Tile name</string>
+    <string name="admin_yt_link_cd">YouTube link</string>
+    <string name="admin_yt_channel">Channel</string>
+    <string name="admin_yt_playlist">Playlist</string>
+    <string name="admin_yt_link_placeholder_channel" translatable="false">youtube.com/@channel</string>
+    <string name="admin_yt_link_placeholder_playlist" translatable="false">youtube.com/playlist?list=…</string>
+    <string name="admin_yt_test">Test</string>
+    <string name="admin_yt_remove_cd">Remove tile</string>
+    <string name="admin_yt_add">Add a tile</string>
+    <string name="admin_yt_helper">Up to 30 tiles. Her screen shows six at a time, with More and Previous buttons. With only one, the YouTube button opens it directly.</string>
+    <string name="admin_yt_none">No YouTube tiles yet. Without any, her YouTube button opens the YouTube app.</string>
+    <string name="admin_yt_hint_channel">Paste a channel link, such as youtube.com/@name.</string>
+    <string name="admin_yt_hint_playlist">A watch link with v= and list= starts playing straight away; a playlist link opens the playlist page.</string>
+    <string name="admin_yt_ok_channel">Opens the channel page.</string>
+    <string name="admin_yt_ok_playlist_autoplay">Watch link: starts playing straight away.</string>
+    <string name="admin_yt_ok_playlist_page">Opens the playlist page, where she must tap Play. Use a watch link to start playing straight away.</string>
+    <string name="admin_yt_error_not_youtube">This is not a YouTube link. This tile will not appear on her screen.</string>
+    <string name="admin_yt_error_is_playlist">This is a playlist link. Choose Playlist to use it.</string>
+    <string name="admin_yt_error_is_channel">This is a channel link. Choose Channel to use it.</string>
+    <string name="admin_yt_error_channel_form">Use a channel link: youtube.com/@name, /channel/UC… or /c/name. Not shown on her screen.</string>
+    <string name="admin_yt_error_playlist_form">Use a playlist link (playlist?list=…) or a watch link with v= and list=. Not shown on her screen.</string>
+
+    <!-- Appearance -->
+    <string name="admin_look_subtitle">Changes show on her screen straight away.</string>
+    <string name="admin_look_colour">Colour</string>
+    <string name="admin_look_colour_rose">Rose</string>
+    <string name="admin_look_colour_plum">Plum</string>
+    <string name="admin_look_colour_lavender">Lavender</string>
+    <string name="admin_look_text_size">Text size</string>
+    <string name="admin_look_text_large">Large</string>
+    <string name="admin_look_text_extra_large">Extra large</string>
+    <string name="admin_look_flowers">Flowers</string>
+    <string name="admin_look_on">On</string>
+    <string name="admin_look_off">Off</string>
+    <string name="admin_look_name">Name in the greeting</string>
+    <string name="admin_look_name_placeholder">Leave empty for no name</string>
+
+    <!-- Quick launch -->
+    <string name="admin_quick_subtitle">Everything hidden from her screen stays reachable from here.</string>
+    <string name="admin_quick_settings">Settings</string>
+    <string name="admin_quick_settings_hint">Wi-Fi, sound, brightness</string>
+    <string name="admin_quick_play_store">Play Store</string>
+    <string name="admin_quick_play_store_hint">Install or update apps</string>
+    <string name="admin_quick_all_apps">All apps</string>
+    <string name="admin_quick_all_apps_hint">Open anything on the tablet</string>
+    <string name="admin_quick_files">Files</string>
+    <string name="admin_quick_files_hint">Photos and downloads</string>
+    <string name="admin_quick_update">Software update</string>
+    <string name="admin_quick_update_hint">Check for tablet updates</string>
+    <string name="admin_quick_home_app">Switch home app</string>
+    <string name="admin_quick_home_app_hint">Go back to the OnePlus home screen</string>
+    <string name="admin_all_apps_subtitle">Tap an app to open it.</string>
+
+    <!-- Remote -->
+    <string name="admin_section_remote">Remote</string>
+    <string name="admin_remote_subtitle">Change her tiles from anywhere by editing a Google Sheet. The tablet reads the sheet every few minutes while her screen is showing.</string>
+    <string name="admin_remote_link_cd">Sheet link</string>
+    <string name="admin_remote_link_placeholder">Paste the sheet link</string>
+    <string name="admin_remote_sync_now">Sync now</string>
+    <string name="admin_remote_turn_off">Turn off</string>
+    <string name="admin_remote_status_off">Off. Her tiles are set on this tablet.</string>
+    <string name="admin_remote_status_syncing">Reading the sheet…</string>
+    <string name="admin_remote_status_never">The sheet has not been read yet. Tap Sync now.</string>
+    <string name="admin_remote_status_ok">Her screen matches the sheet. Last read: %1$s.</string>
+    <string name="admin_remote_error_bad_link">This is not a link that starts with https://. Her tiles have not changed.</string>
+    <string name="admin_remote_error_unreachable">Could not reach the sheet. Check the Wi-Fi. Her tiles stay as they are, and the tablet will try again.</string>
+    <string name="admin_remote_error_not_a_sheet">This link does not open a sheet. In Google Sheets, use File &gt; Share &gt; Publish to web and paste that link. Her tiles have not changed.</string>
+    <string name="admin_remote_error_empty">The sheet has no tile rows. Her tiles have not changed.</string>
+    <string name="admin_remote_error_rows">The sheet has mistakes, so her tiles have not changed. Fix these rows:</string>
+    <string name="admin_remote_skipped">These rows were skipped:</string>
+    <string name="admin_remote_row_unknown_type">Row %1$d: the first column must be App, Channel, Playlist or Video.</string>
+    <string name="admin_remote_row_bad_link">Row %1$d: the third column is not a YouTube channel, playlist or video link.</string>
+    <string name="admin_remote_row_missing_app">Row %1$d: no app is named.</string>
+    <string name="admin_remote_row_app_not_found">Row %1$d: no app with this name is on the tablet.</string>
+    <string name="admin_remote_row_too_many_apps">Row %1$d: only five apps fit on her screen.</string>
+    <string name="admin_remote_row_too_many_youtube">Row %1$d: only 30 YouTube tiles fit.</string>
+    <string name="admin_remote_how_title">How to set it up</string>
+    <string name="admin_remote_how_1">1. Make a Google Sheet with three columns: Type, Label, and Link or app. Use one row for each tile.</string>
+    <string name="admin_remote_how_2">2. For an app, write App in the first column and the app\'s name, as shown on this tablet, in the third. A label is optional and renames the tile.</string>
+    <string name="admin_remote_row_bad_picture">Row %1$d: the Picture column is not a link starting with https://. YouTube\'s picture is used instead.</string>
+    <string name="admin_remote_how_3">3. For YouTube, write Channel, Playlist or Video, then the tile\'s label, then the link. Leave the label empty to use YouTube\'s own title. The tile shows YouTube\'s picture; to use your own, put a link to an image in a fourth column, Picture.</string>
+    <string name="admin_remote_how_4">4. In Google Sheets, choose File &gt; Share &gt; Publish to web, press Publish, and paste the link here.</string>
+    <string name="admin_remote_how_5">5. If a row has a mistake, nothing changes on her screen until the sheet is fixed.</string>
+    <string name="admin_remote_managed">These tiles come from your sheet. Change them in the sheet, or turn the sheet off under Remote to edit them here.</string>
+</resources>
